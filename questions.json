@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Você acha que a IA valeu a pena?",
+    "opcoes": ["Sim", "Não", "Mais ou menos"]
+  },
+  {
+    "id": 2,
+    "pergunta": "A IA ajuda no seu dia a dia?",
+    "opcoes": ["Muito", "Pouco", "Nada"]
+  },
+  {
+    "id": 3,
+    "pergunta": "Você confia na IA?",
+    "opcoes": ["Sim", "Não", "Depende"]
+  },
+  {
+    "id": 4,
+    "pergunta": "A IA pode substituir humanos no futuro?",
+    "opcoes": ["Sim", "Não", "Em parte"]
+  },
+  {
+    "id": 5,
+    "pergunta": "A IA traz mais benefícios ou riscos?",
+    "opcoes": ["Benefícios", "Riscos", "Equilíbrio"]
+  },
+  {
+    "id": 6,
+    "pergunta": "Você usaria IA para tomar decisões importantes?",
+    "opcoes": ["Sim", "Não", "Talvez"]
+  },
+  {
+    "id": 7,
+    "pergunta": "Com que frequência você usa IA?",
+    "opcoes": ["Todos os dias", "Algumas vezes na semana", "Raramente"]
+  },
+  {
+    "id": 8,
+    "pergunta": "Você usa IA mais para qual finalidade?",
+    "opcoes": ["Estudo", "Trabalho", "Diversão"]
+  },
+  {
+    "id": 9,
+    "pergunta": "Você acha que a IA pode ser perigosa?",
+    "opcoes": ["Sim", "Não", "Depende do uso"]
+  },
+  {
+    "id": 10,
+    "pergunta": "A IA deveria ser mais regulamentada?",
+    "opcoes": ["Sim", "Não", "Não sei"]
+  },
+  {
+    "id": 11,
+    "pergunta": "Você já substituiu algo que fazia manualmente por IA?",
+    "opcoes": ["Sim", "Não", "Parcialmente"]
+  },
+  {
+    "id": 12,
+    "pergunta": "Você acha que a IA pode afetar empregos?",
+    "opcoes": ["Muito", "Pouco", "Nada"]
+  }
+]

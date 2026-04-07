@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Questionário IA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>QUESTIONÁRIO SOBRE IA</h1>
+
+    {% for q in questions %}
+        <div class="card">
+            <h2>{{ q.pergunta }}</h2>
+
+            {% for op in q.opcoes %}
+                <button onclick="selectOption({{ q.id }}, '{{ op }}', this)" data-q="{{ q.id }}">
+                    {{ op }}
+                </button>
+            {% endfor %}
+        </div>
+    {% endfor %}
+
+    <button onclick="submitAnswers()" class="submit">Enviar Respostas</button>
+
+    <h2 id="totalUsers"></h2>
+
+    <h1>📊 Dashboard</h1>
+    <canvas id="chart"></canvas>
+
+    <h1 style="margin-top:40px;">📈 Resultados</h1>
+    <div id="results"></div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
